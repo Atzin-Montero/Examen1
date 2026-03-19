@@ -1,0 +1,29 @@
+body {
+    background-color: #d9ef9f;
+}
+p {
+    color : #203500;
+    background-color: #b7cd71;
+    padding: 20px;
+    border-radius: 3%;
+}
+input {
+    width: 80%;
+}
+button {
+    background-color: #586e26;
+    color : #b7cd71;
+    font-style:italic;
+    size: 30px;
+    margin-bottom:20px;
+}
+th {
+    background-color: #96ac60;
+    color: #203500;
+}
+table {
+    background-color: #778c43;
+}
+td {
+    color : #d9ef9f;
+}
